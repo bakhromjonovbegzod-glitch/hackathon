@@ -1,5 +1,240 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+.healthyHeader {
+    display: flex;
+    justify-content: space-around;
+    padding-top: 50px;
+    gap: 200px;
+}
+
+.healthyLogo {
+    font-size: 32px;
+    width: 200px;
+    line-height: 108%;
+}
+
+.boxsHelthy {
+    display: flex;
+    gap: 20px;
+}
+
+.searchBuuton {
+    background-color: #F6F6F7;
+    width: 200px;
+    border-radius: 13px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border: none;
+    padding: 11px;
+    color: #8A8C90;
+}
+
+.box1Header {
+    padding: 17px;
+    text-align: center;
+    align-self: center;
+    width: 52px;
+    background-color: #EEEEEF;
+    border-radius: 10px;
+}
+
+.box2Menue {
+    background-color: #C2E66E;
+    color: black;
+    padding: 20px;
+    align-items: center;
+    border-radius: 20px;
+}
+
+.featuredMenu {
+    font-size: 25px;
+    line-height: 125%;
+    font-weight: 60;
+    margin-bottom: 20px;
+}
+
+.turkeyMenu {
+    background-color: #F9F4F2;
+    border-radius: 16px;
+    padding: 20px;
+    gap: 30px;
+    width: 80%;
+    margin: 0 auto;
+    margin-top: 100px;
+    display: flex;
+    justify-content: space-around;
+
+}
+
+.turkeyRise {
+    width: 400px;
+    height: 70px;
+    font-size: 32px;
+    color: #272932;
+    line-height: 108%;
+}
+
+.turkeYContainer {
+    display: flex;
+    flex-direction: column;
+
+}
+
+.menueLunch:hover {
+    background-color: dodgerblue;
+    transition: all 1s;
+}
+
+.menueLunch {
+    padding: 10px;
+    background-color: #FFCB65;
+    border-radius: 10px;
+    width: 62px;
+    align-self: center;
+}
+
+.menueStar {
+    width: 100%;
+    gap: 5px;
+    color: #52545B;
+    line-height: 130%;
+    gap: 20px;
+}
+
+.fa-star {
+    color: #FFCB65;
+}
+
+.lunchBox {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-top: 50px;
+}
+
+.cardsTurkey {
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.difficultyTurkey {
+    color: #8A8C90;
+    font-size: 20px;
+}
+
+.mediumTurkey {
+    color: #4D5260;
+    font-size: 25px;
+    line-height: 125%;
+}
+
+.cardsMedium {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    width: 522px;
+}
+
+.planButton:hover {
+    background-color: #80a230;
+    transition: all 500ms;
+    color: white;
+}
+
+.planButton {
+    background-color: #C2E66E;
+    padding: 20px 130px;
+    border: none;
+    border-radius: 15px;
+    margin-top: 40px;
+}
+
+.menuButuns1:hover {
+    background-color: gray;
+    transition: all 800ms;
+}
+
+.menuButuns1 {
+    background-color: #C2E66E;
+    width: 50px;
+    border-radius: 10px;
+    padding: 10px;
+    border: none;
+}
+
+.menuButuns:hover {
+    background-color: green;
+    transition: all 700ms;
+}
+
+.menuButuns {
+    background-color: gray;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.caloriesButton {
+    background-color: gray;
+    border-radius: 10px;
+    padding: 10px;
+    color: white;
+    border: none;
+}
+
+.sortBox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.breakfastBox {
+    display: flex;
+    justify-content: space-around;
+    gap: 200px;
+    margin-top: 60px;
+}
+
+.allMenu {
+    position: relative;
+
+    left: 200px;
+    top: 40px;
+    font-size: 30px;
+}
+
+.meatMenu {
+    background-color: #F9F4F2;
+    padding: 30px;
+    width: 80%;
+    margin: 20px auto;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.breakfastButton1 {
+    background-color: #C2E66E;
+    width: 100px;
+    border-radius: 10px;
+    padding: 10px;
+    border: none;
+}
+.breakfastButton2{
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background-color: grey;
+    color: white;
+}
+.breakfastButtons{
+    display: flex;
+    gap: 10px;
 }
